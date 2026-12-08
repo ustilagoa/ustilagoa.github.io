@@ -22,6 +22,11 @@ description: iPhone / iPad 向けアプリのサポートとプライバシー�
   <span>読み終えた本をバーコードひと読みで記録する読書記録アプリ。</span>
 </a>
 
+<a class="card" href="{{ '/melloscore/' | relative_url }}">
+  <strong>MelloScore（メロスコア）</strong>
+  <span>ピアノの PDF 楽譜を iPad で開き、めくり、書き込む楽譜ビューアー。</span>
+</a>
+
 ## お問い合わせ
 
 {% include contact.md %}
